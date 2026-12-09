@@ -1,7 +1,7 @@
 (defsystem "revision-protocol"
   :version "0.4.0"
   :description "CLOS revision protocol for cl-stack: immutable revision DAG, movable refs and immutable tags with CAS updates, revision designators (as-of on recorded/valid time), graph walks; content (states and deltas on diff-protocol), targets and transition plans, projections, composite revisions"
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ((:version "datetime-protocol" "0.1.3")
                (:version "bordeaux-threads" "0.9.4")
