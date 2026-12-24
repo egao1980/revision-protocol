@@ -21,7 +21,7 @@
   :in-order-to ((test-op (test-op "revision-protocol/tests"))))
 
 (defsystem "revision-protocol/tests"
-  :depends-on ("revision-protocol" "diff-protocol" "bordeaux-threads" "rove")
+  :depends-on ("revision-protocol" "diff-protocol" "bordeaux-threads" (:version "rove" "0.15.1") (:version "rove-fixtures" "0.1.2"))
   :pathname "tests"
   :serial t
   :components ((:file "package")
