@@ -15,8 +15,6 @@
 
 (defvar *sexp* (make-instance 'stack-diff:sexp-diff-engine))
 
-(defun %q (x) (list 'quote x))
-
 (defun %st= (a b)
   "State equality every R0b assertion uses (sexp engine)."
   (stack-diff:state-equal *sexp* a b))
@@ -169,7 +167,7 @@ KEYS pass to MAKE-IN-MEMORY-TARGET."
 (defun plan-shape-rows ()
   (loop for primary in *primaries*
         nconc (loop for (from to shape base) in *transitions*
-                    collect (list primary from to (%q shape) base))))
+                    collect (list primary from to shape base))))
 
 (defun plan-shape-ids ()
   (loop for primary in *primaries*
